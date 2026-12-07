@@ -1,0 +1,7 @@
+{
+  "name": "PromptCraft AI - Prompt Compressor & Optimizer",
+  "description": "Intelligent prompt compression, optimization, and prompt engineering suite powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
